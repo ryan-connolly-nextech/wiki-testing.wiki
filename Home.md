@@ -1,3 +1,3 @@
 Welcome to the wiki-testing wiki!
 
-![](images/nextech-docking-and-configuration-manager.png "ALT TEXT")
+![](images/greenrain1.jpg "ALT TEXT") 
