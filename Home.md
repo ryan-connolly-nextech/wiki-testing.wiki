@@ -1,3 +1,3 @@
 Welcome to the wiki-testing wiki!
 
-(test commit to branch from cli x2)
+[link text](images/nextech-docking-and-configuration-manager.png "ALT TEXT")
